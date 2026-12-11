@@ -68,6 +68,8 @@
       gimp-with-plugins
       screen
       anki
+      zip
+      unzip
 
       kdePackages.okular
 
